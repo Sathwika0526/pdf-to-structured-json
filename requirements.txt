@@ -1,0 +1,9 @@
+anthropic>=0.28.0
+pdfplumber>=0.11.0
+pydantic>=2.7.0
+pandas>=2.2.0
+reportlab>=4.2.0
+# Optional OCR support (uncomment if needed for scanned PDFs):
+# pytesseract>=0.3.10
+# pdf2image>=1.17.0
+# Pillow>=10.3.0

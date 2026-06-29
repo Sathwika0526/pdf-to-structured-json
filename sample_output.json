@@ -1,0 +1,31 @@
+{
+  "product_name": "Canon EOS R5 Mirrorless Camera",
+  "model_number": "EOS R5 / DS126781",
+  "key_specifications": [
+    "45.0 MP Full-Frame CMOS sensor",
+    "ISO Range: 100-51200 (expandable to 50-102400)",
+    "Shutter Speed: 1/8000 to 30 sec, Bulb",
+    "Continuous Shooting: Up to 20 fps (electronic shutter)",
+    "Video: 8K RAW up to 29.97fps, 4K up to 120fps",
+    "5,940 AF zones with Dual Pixel CMOS AF II",
+    "8-stop In-Body Image Stabilization (IBIS)",
+    "Dual CFexpress Type B / SD UHS-II card slots",
+    "Battery: LP-E6NH (~490 shots CIPA)",
+    "Weight: 738g body only",
+    "Dimensions: 138.5 x 97.5 x 88.0mm"
+  ],
+  "compatibility": [
+    "Canon RF mount lenses (native)",
+    "Canon EF/EF-S lenses via EF-EOS R adapter",
+    "Canon EF-M lenses via adapter",
+    "Battery Grip BG-R10",
+    "Wireless File Transmitter WFT-R10",
+    "Speedlite EL-1, 600EX II-RT, 430EX III-RT",
+    "Wi-Fi 802.11ac 5GHz / 2.4GHz",
+    "Bluetooth 5.0",
+    "USB 3.1 Gen 2 Type-C"
+  ],
+  "price_range": "$3,899.00 USD",
+  "category": "Professional Mirrorless Camera",
+  "source_chunks": 6
+}
